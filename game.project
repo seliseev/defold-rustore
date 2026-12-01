@@ -2,4 +2,4 @@
 title = defold-rustore
 
 [library]
-include_dirs = extension_rustore_core,extension_rustore_pay,extension_rustore_review
+include_dirs = extension_rustore_core,extension_rustore_pay,extension_rustore_review,extension_rustore_appupdate
